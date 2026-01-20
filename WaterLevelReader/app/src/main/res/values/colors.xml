@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="accent_color">#03DAC5</color>
+    
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    
+    <color name="background_light">#FAFAFA</color>
+    <color name="surface_color">#FFFFFF</color>
+    
+    <color name="success_color">#4CAF50</color>
+    <color name="warning_color">#FF9800</color>
+    <color name="error_color">#F44336</color>
+    
+    <!-- 商业化功能新增颜色 -->
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_blue">#2196F3</color>
+    <color name="warning_orange">#FF9800</color>
+    
+    <!-- 环境指示器颜色 -->
+    <color name="environment_calm">#4CAF50</color>
+    <color name="environment_moderate">#2196F3</color>
+    <color name="environment_rough">#FF9800</color>
+    <color name="environment_extreme">#F44336</color>
+</resources>

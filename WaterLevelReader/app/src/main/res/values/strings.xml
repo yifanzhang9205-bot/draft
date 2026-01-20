@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">水尺读数识别</string>
+    
+    <!-- 主界面 -->
+    <string name="main_title">水尺读数识别</string>
+    <string name="main_subtitle">通过视频自动识别水尺刻度读数</string>
+    <string name="btn_record_video">拍摄视频</string>
+    <string name="btn_select_video">选择视频文件</string>
+    
+    <!-- 分析界面 -->
+    <string name="analysis_title">视频分析</string>
+    <string name="status_analyzing">正在分析视频...</string>
+    <string name="status_complete">分析完成</string>
+    <string name="status_no_ruler">未检测到水尺</string>
+    
+    <string name="result_water_level">水位读数: %.2f cm</string>
+    <string name="result_confidence">置信度: %.1f%%</string>
+    <string name="result_frame_count">分析帧数: %d</string>
+    
+    <string name="btn_reanalyze">重新分析</string>
+    <string name="btn_back">返回</string>
+    
+    <!-- 提示信息 -->
+    <string name="tips_usage">使用提示：\n• 确保水尺刻度清晰可见\n• 保持相机稳定\n• 光线充足，避免反光</string>
+    <string name="tips_analysis">分析说明：\n• 系统会自动提取视频关键帧\n• 识别水尺刻度和数字\n• 计算平均读数和置信度\n• 置信度越高结果越可靠</string>
+    
+    <!-- 错误信息 -->
+    <string name="error_permission">需要相机和存储权限才能使用此应用</string>
+    <string name="error_analysis_failed">视频分析失败</string>
+    <string name="error_no_ruler_detected">请确保视频中包含清晰的水尺刻度</string>
+    
+    <!-- 权限相关 -->
+    <string name="permission_granted">权限已授予</string>
+</resources>

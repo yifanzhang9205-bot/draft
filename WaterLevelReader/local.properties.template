@@ -1,0 +1,12 @@
+# 这是一个模板文件，请复制为 local.properties 并填入你的SDK路径
+# 
+# Location of the Android SDK. This is only used by Gradle.
+# For customization when using a Version Control System, please read the
+# header note.
+#
+# 示例路径（请根据你的实际安装路径修改）：
+# Windows: sdk.dir=C\:\\Users\\YourName\\AppData\\Local\\Android\\Sdk
+# macOS: sdk.dir=/Users/YourName/Library/Android/sdk
+# Linux: sdk.dir=/home/YourName/Android/Sdk
+
+sdk.dir=YOUR_ANDROID_SDK_PATH_HERE
